@@ -31,17 +31,14 @@ window.CONFERENCE_CONFIG = {
     ]
   },
 
-  // Exact topic list from the SOC planning document
+  // Conference topics in display order
   topics: [
-    "Curved spacetime QFT, cosmic strings",
-    "Early universe GWs",
-    "LIGO",
-    "Stochastic background",
-    "CBCs",
-    "CWs",
-    "Calibration",
-    "Clusters and HP computing",
-    "Pulsars",
+    "Curved spacetime QFT, (anti) de Sitter space",
+    "Cosmic Strings",
+    "Stochastic GW background",
+    "Compact Binary Coalescences",
+    "Continuous Waves",
+    "Clusters and HP computing, Volunteer Distributed Computing",
     "Discovering new pulsars",
     "PTAs"
   ],

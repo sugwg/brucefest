@@ -1,6 +1,6 @@
 # Gravity Across Scales: From the Early Universe to SMBHs (BruceFest 2027)
 
-Official conference website for **Gravity Across Scales: from the early Universe to SMBHs** — A Workshop Celebrating the Career of Prof. Bruce Allen (**22–26 May 2027, Ischia Island, Italy**).
+Official conference website for **Gravity Across Scales: from the early Universe to SMBHs** — A Conference Celebrating the Career of Prof. Bruce Allen (**22–26 May 2027, Ischia Island, Italy**).
 
 ## Hosting on GitHub Pages
 
