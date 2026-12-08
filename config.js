@@ -38,6 +38,7 @@ window.CONFERENCE_CONFIG = {
     "Stochastic GW background",
     "Compact Binary Coalescences",
     "Continuous Waves",
+    "Unmodelled GW bursts",
     "Clusters and HP computing, Volunteer Distributed Computing",
     "Discovering new pulsars",
     "PTAs"
