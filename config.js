@@ -56,10 +56,14 @@ window.CONFERENCE_CONFIG = {
   },
 
   speakers: {
-    wip: true,
+    wip: false,
     wipText: "The list of invited speakers is currently in preparation (work in progress) and will be posted here as confirmations are received.",
     // Add confirmed speakers here: { name: "First Last", affiliation: "Institution" }
-    confirmedList: []
+    confirmedList: [
+      { name: "Colin Clark", affiliation: "Max Planck Institute for Gravitational Physics, Hannover, Germany" },
+      { name: "Joe Romano", affiliation: "University of Texas Rio Grande Valley, USA" },
+      { name: "Xavier Siemens", affiliation: "Oregon State University, USA" }
+    ]
   },
 
   schedule: {
