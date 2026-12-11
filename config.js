@@ -62,7 +62,8 @@ window.CONFERENCE_CONFIG = {
     confirmedList: [
       { name: "Colin Clark", affiliation: "Max Planck Institute for Gravitational Physics, Hannover, Germany" },
       { name: "Joe Romano", affiliation: "University of Texas Rio Grande Valley, USA" },
-      { name: "Xavier Siemens", affiliation: "Oregon State University, USA" }
+      { name: "Xavier Siemens", affiliation: "Oregon State University, USA" },
+      { name: "David P. Anderson", affiliation: "UC Berkeley, USA" }
     ]
   },
 
@@ -89,7 +90,7 @@ window.CONFERENCE_CONFIG = {
     rows: [
       { label: "Registration status", value: "Work in progress — not yet open" },
       { label: "Fee payment", value: "Handled via external payment portal (link to be posted here)" },
-      { label: "Hotel accommodation", value: "Special all-inclusive meal & room rate at Hotel Continental Ischia (booking instructions to follow)" }
+      { label: "Hotel accommodation", value: "Special room rate at Hotel Continental Ischia includes breakfast, dinner, and access to the spa facilities. Lunch tickets are available for purchase." }
     ]
   },
 
@@ -99,7 +100,7 @@ window.CONFERENCE_CONFIG = {
     islandMapUrl: "https://maps.app.goo.gl/8rX2ijPEhHPXnoXb8",
     venueParagraphs: [
       "The conference will take place at the Hotel Continental Ischia, located in Ischia Porto on the island of Ischia in the Gulf of Naples.",
-      "Participants will be offered a special conference rate for accommodation at the hotel, which includes all meals and provides the setting for the meeting’s discussions and activities. We encourage everyone to stay at the conference hotel."
+      "The hotel offers participants a special conference room rate that includes breakfast, dinner, and access to the spa facilities. Lunch tickets are available for purchase. The hotel will host the meeting’s discussions and activities, and we encourage everyone to stay there."
     ],
     venueWipText: "Instructions and booking codes for reserving your room at the special conference rate are currently being finalized and will be posted here alongside registration.",
     directions: [
