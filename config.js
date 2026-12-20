@@ -35,10 +35,7 @@ window.CONFERENCE_CONFIG = {
   topics: [
     "Curved spacetime QFT, (anti) de Sitter space",
     "Cosmic Strings",
-    "Stochastic GW background",
-    "Compact Binary Coalescences",
-    "Continuous Waves",
-    "Unmodelled GW bursts",
+    "LIGO searches and search-methods",
     "Clusters and HP computing, Volunteer Distributed Computing",
     "Discovering new pulsars",
     "PTAs"
@@ -64,7 +61,9 @@ window.CONFERENCE_CONFIG = {
       { name: "Joe Romano", affiliation: "University of Texas Rio Grande Valley, USA" },
       { name: "Xavier Siemens", affiliation: "Oregon State University, USA" },
       { name: "David P. Anderson", affiliation: "UC Berkeley, USA" },
-      { name: "Adrian Ottewill", affiliation: "University College Dublin, Ireland" }
+      { name: "Adrian Ottewill", affiliation: "University College Dublin, Ireland" },
+      { name: "Vicky Kalogera", affiliation: "Northwestern University, USA" },
+      { name: "Paul Shellard", affiliation: "University of Cambridge, UK" }
     ]
   },
 
