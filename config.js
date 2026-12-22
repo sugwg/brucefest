@@ -63,7 +63,8 @@ window.CONFERENCE_CONFIG = {
       { name: "David P. Anderson", affiliation: "UC Berkeley, USA" },
       { name: "Adrian Ottewill", affiliation: "University College Dublin, Ireland" },
       { name: "Vicky Kalogera", affiliation: "Northwestern University, USA" },
-      { name: "Paul Shellard", affiliation: "University of Cambridge, UK" }
+      { name: "Paul Shellard", affiliation: "University of Cambridge, UK" },
+      { name: "Patrick Brady", affiliation: "University of Wisconsin–Milwaukee, USA" }
     ]
   },
 
