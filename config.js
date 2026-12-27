@@ -82,20 +82,20 @@ window.CONFERENCE_CONFIG = {
   },
 
   registration: {
-    wip: true,
-    wipText: "Registration and abstract submission will open soon. Fee and payment details and hotel booking information are available now.",
-    // Google Form (registration + optional abstract). Paste the link here when registration opens:
-    // "https://docs.google.com/forms/d/1iStxO8OehkCbBtcBLas-liXyLBBPsoPZkAOQoW4HMCM/viewform"
-    registrationUrl: "",
-    registrationLabel: "Registration & Abstract Submission (opening soon)",
+    wip: false,
+    wipText: "",
+    // Google Form: registration + optional abstract submission
+    registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSem4mCKk_mbOS0mNzFZCWMX7aEjjkkhTVv5x3lBuqUrYwrVcQ/viewform",
+    registrationLabel: "Register & Submit an Abstract",
     paymentUrl: "payment.html",
     paymentLabel: "Conference Fee Payment (Bank Transfer)",
     hotelFormUrl: "https://drive.google.com/file/d/1mJR4oILN-okTUGZLr6GUnHPtqiFK-8bs/view?usp=sharing",
     hotelFormLabel: "Hotel Booking Form (PDF)",
     rows: [
-      { label: "Registration", value: "Opening soon" },
+      { label: "Registration", value: "Open — register via the online form. Registration closes on 3 May 2027." },
       { label: "Early-bird fee", value: "€280 — registration and payment by 1 February 2027" },
-      { label: "Regular fee", value: "TBD" },
+      { label: "Regular fee", value: "€320 — 2 February to 3 May 2027" },
+      { label: "Abstract submission", value: "Optional, through the registration form (paying the fee is not required to submit). Deadline: 15 March 2027. You can add or update an abstract later using the “Edit response” link in your confirmation email." },
       { label: "Registration & payment", value: "Registering and paying are two separate steps. Your registration is confirmed once we have received your conference fee payment, so you are welcome to register first and pay afterwards." },
       { label: "Fee payment", value: "By bank transfer in euro to ARAP (Associazione Romana per le Astroparticelle). See the payment page for bank details." },
       { label: "Hotel booking", value: "Booked and paid directly with Hotel Continental Ischia, separately from the conference fee. Send the hotel booking form (PDF) by 22 March 2027 to guarantee the conference rates: €170/night single, €220/night double (total for two people), breakfast and dinner included." }
