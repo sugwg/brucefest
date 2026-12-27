@@ -98,7 +98,6 @@ window.CONFERENCE_CONFIG = {
       { label: "Regular fee", value: "TBD — after 1 February 2027" },
       { label: "On-site fee", value: "TBD" },
       { label: "Fee payment", value: "By bank transfer in euro to ARAP (Associazione Romana per le Astroparticelle). See the payment page for bank details." },
-      { label: "Conference dinner", value: "Included for all registered participants." },
       { label: "Hotel booking", value: "Book directly with Hotel Continental Ischia using the hotel booking form (PDF) by 22 March 2027 to guarantee the conference rates: €170/night single, €220/night double (total for two people), breakfast and dinner included. Lunch tickets are available separately." }
     ]
   },
