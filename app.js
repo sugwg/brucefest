@@ -226,7 +226,7 @@
       ${
         venueAndTravel.hotelBooking
           ? `<h3 class="sub-label" id="hotel">Hotel Booking &amp; Payment</h3>
-             <div class="editorial-prose"><p>${escapeHtml(venueAndTravel.hotelBooking)}</p></div>
+             <div class="editorial-prose">${(Array.isArray(venueAndTravel.hotelBooking) ? venueAndTravel.hotelBooking : [venueAndTravel.hotelBooking]).map((p) => `<p>${escapeHtml(p)}</p>`).join("")}</div>
              ${
                config.registration && config.registration.hotelFormUrl
                  ? `<div class="editorial-links-row" style="margin-bottom: 1.5rem;"><a href="${escapeHtml(config.registration.hotelFormUrl)}" class="editorial-link" target="_blank" rel="noopener">${escapeHtml(config.registration.hotelFormLabel || "Hotel Booking Form")} →</a></div>`

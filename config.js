@@ -94,11 +94,11 @@ window.CONFERENCE_CONFIG = {
     hotelFormLabel: "Hotel Booking Form (PDF)",
     rows: [
       { label: "Registration", value: "Opening soon" },
-      { label: "Early-bird fee", value: "€280 — until 1 February 2027" },
-      { label: "Regular fee", value: "TBD — after 1 February 2027" },
-      { label: "On-site fee", value: "TBD" },
+      { label: "Early-bird fee", value: "€280 — registration and payment by 1 February 2027" },
+      { label: "Regular fee", value: "TBD" },
+      { label: "Registration & payment", value: "Registering and paying are two separate steps. Your registration is confirmed once we have received your conference fee payment, so you are welcome to register first and pay afterwards." },
       { label: "Fee payment", value: "By bank transfer in euro to ARAP (Associazione Romana per le Astroparticelle). See the payment page for bank details." },
-      { label: "Hotel booking", value: "Book directly with Hotel Continental Ischia using the hotel booking form (PDF) by 22 March 2027 to guarantee the conference rates: €170/night single, €220/night double (total for two people), breakfast and dinner included. Lunch tickets are available separately." }
+      { label: "Hotel booking", value: "Booked and paid directly with Hotel Continental Ischia, separately from the conference fee. Send the hotel booking form (PDF) by 22 March 2027 to guarantee the conference rates: €170/night single, €220/night double (total for two people), breakfast and dinner included." }
     ]
   },
 
@@ -111,7 +111,11 @@ window.CONFERENCE_CONFIG = {
       "The hotel offers participants a special conference room rate that includes breakfast, dinner, and access to the spa facilities. Lunch tickets are available for purchase. The hotel will host the meeting’s discussions and activities, and we ask everyone to stay there."
     ],
     venueWipText: "",
-    hotelBooking: "To book at the conference rate, fill out the hotel booking form (PDF) and send it directly to the hotel at booking@hotelcontinentalischia.it by 22 March 2027. The form explains how to pay the hotel; hotel costs are paid directly to the hotel, separately from the conference fee. Rates: €170/night single occupancy, €220/night double occupancy (total for two people), breakfast and dinner included. The conference is conceived as a residential meeting, so we ask all participants to stay at the Hotel Continental Ischia for the duration of the conference.",
+    hotelBooking: [
+      "We ask all participants to stay at the Hotel Continental Ischia for the duration of the conference, which has been conceived as a residential meeting. Conference rates: €170 per night for a Classic double room for single use, €220 per night for a Classic twin/double room for two people; both include breakfast, dinner, Wi-Fi, service and 10% VAT. Lunch tickets can be purchased for €30 per person.",
+      "How to book: fill out the hotel booking form (PDF) and email it directly to booking@hotelcontinentalischia.it by 22 March 2027. After that date room availability and rates are not guaranteed.",
+      "How to pay: the hotel is paid directly, separately from the conference fee. Once the hotel confirms your booking, a deposit of one night is due, either by credit card through a secure payment link the hotel emails you, or by bank transfer to the hotel (account details are on the booking form). The remaining balance is paid at check-in, and the city tax (€5 per adult per night) is paid at the front desk at check-out. The deposit is refunded only for written cancellations received before 1 May 2027."
+    ],
     directions: [
       {
         title: "By Air or High-Speed Rail to Naples",
