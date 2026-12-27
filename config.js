@@ -82,16 +82,24 @@ window.CONFERENCE_CONFIG = {
   },
 
   registration: {
-    wip: true,
-    wipText: "Registration and the external payment link are currently a work in progress. Details on registration deadlines, the conference fee, and hotel booking instructions will be published here once registration opens.",
-    registrationUrl: "", // Paste external registration URL here when ready
-    registrationLabel: "Registration Form (Work in Progress)",
-    paymentUrl: "", // Paste external payment portal URL here when ready
-    paymentLabel: "External Payment Link (Work in Progress)",
+    wip: false,
+    wipText: "",
+    // Google Form (registration + optional abstract). Works once the form is published.
+    registrationUrl: "https://docs.google.com/forms/d/1iStxO8OehkCbBtcBLas-liXyLBBPsoPZkAOQoW4HMCM/viewform",
+    registrationLabel: "Register & Submit an Abstract",
+    paymentUrl: "payment.html",
+    paymentLabel: "Conference Fee Payment (Bank Transfer)",
+    hotelFormUrl: "https://drive.google.com/file/d/1mJR4oILN-okTUGZLr6GUnHPtqiFK-8bs/view?usp=sharing",
+    hotelFormLabel: "Hotel Booking Form (PDF)",
     rows: [
-      { label: "Registration status", value: "Work in progress — not yet open" },
-      { label: "Fee payment", value: "Handled via external payment portal (link to be posted here)" },
-      { label: "Hotel accommodation", value: "Special room rate at Hotel Continental Ischia includes breakfast, dinner, and access to the spa facilities. Lunch tickets are available for purchase." }
+      { label: "Registration", value: "Open. Register now via the online form; you may pay the conference fee at a later date. Registration closes on 3 May 2027." },
+      { label: "Early-bird fee", value: "€280 — registration and payment by 1 February 2027" },
+      { label: "Regular fee", value: "TBD — after 1 February 2027" },
+      { label: "On-site fee", value: "TBD" },
+      { label: "Fee payment", value: "By bank transfer in euro to ARAP (Associazione Romana per le Astroparticelle). See the payment page for bank details." },
+      { label: "Conference dinner", value: "Included for all registered participants. Accompanying persons may attend for an additional €50." },
+      { label: "Abstract submission", value: "Optional, through the same form (no fee payment required to submit). Deadline: 15 March 2027. You can add or edit an abstract later using the “Edit response” link in your confirmation email." },
+      { label: "Hotel booking", value: "Book directly with Hotel Continental Ischia using the hotel booking form (PDF) by 22 March 2027 to guarantee the conference rates: €170/night single, €220/night double (total for two people), breakfast and dinner included. Lunch tickets are available separately." }
     ]
   },
 
@@ -101,9 +109,10 @@ window.CONFERENCE_CONFIG = {
     islandMapUrl: "https://maps.app.goo.gl/8rX2ijPEhHPXnoXb8",
     venueParagraphs: [
       "The conference will take place at the Hotel Continental Ischia, located in Ischia Porto on the island of Ischia in the Gulf of Naples.",
-      "The hotel offers participants a special conference room rate that includes breakfast, dinner, and access to the spa facilities. Lunch tickets are available for purchase. The hotel will host the meeting’s discussions and activities, and we encourage everyone to stay there."
+      "The hotel offers participants a special conference room rate that includes breakfast, dinner, and access to the spa facilities. Lunch tickets are available for purchase. The hotel will host the meeting’s discussions and activities, and we ask everyone to stay there."
     ],
-    venueWipText: "Instructions and booking codes for reserving your room at the special conference rate are currently being finalized and will be posted here alongside registration.",
+    venueWipText: "",
+    hotelBooking: "To book at the conference rate, fill out the hotel booking form (PDF) and send it directly to the hotel at booking@hotelcontinentalischia.it by 22 March 2027. Rates: €170/night single occupancy, €220/night double occupancy (total for two people), breakfast and dinner included. The conference is conceived as a residential meeting, so we ask all participants to stay at the Hotel Continental Ischia for the duration of the conference.",
     directions: [
       {
         title: "By Air or High-Speed Rail to Naples",

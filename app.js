@@ -161,8 +161,12 @@
       : `<span class="editorial-link-inactive">${escapeHtml(registration.registrationLabel)}</span>`;
 
     const payLink = registration.paymentUrl
-      ? `<a href="${escapeHtml(registration.paymentUrl)}" class="editorial-link" target="_blank" rel="noopener">${escapeHtml(registration.paymentLabel)} →</a>`
+      ? `<a href="${escapeHtml(registration.paymentUrl)}" class="editorial-link">${escapeHtml(registration.paymentLabel)} →</a>`
       : `<span class="editorial-link-inactive">${escapeHtml(registration.paymentLabel)}</span>`;
+
+    const hotelLink = registration.hotelFormUrl
+      ? `<a href="${escapeHtml(registration.hotelFormUrl)}" class="editorial-link" target="_blank" rel="noopener">${escapeHtml(registration.hotelFormLabel || "Hotel Booking Form")} →</a>`
+      : "";
 
     container.innerHTML = `
       ${registration.wip ? `<p class="status-note">${escapeHtml(registration.wipText)}</p>` : ""}
@@ -172,6 +176,7 @@
       <div class="editorial-links-row">
         ${regLink}
         ${payLink}
+        ${hotelLink}
       </div>
     `;
   }
@@ -218,6 +223,17 @@
       </div>
       ${linksHtml}
       ${venueAndTravel.venueWipText ? `<p class="status-note">${escapeHtml(venueAndTravel.venueWipText)}</p>` : ""}
+      ${
+        venueAndTravel.hotelBooking
+          ? `<h3 class="sub-label">Hotel Booking</h3>
+             <div class="editorial-prose"><p>${escapeHtml(venueAndTravel.hotelBooking)}</p></div>
+             ${
+               config.registration && config.registration.hotelFormUrl
+                 ? `<div class="editorial-links-row" style="margin-bottom: 1.5rem;"><a href="${escapeHtml(config.registration.hotelFormUrl)}" class="editorial-link" target="_blank" rel="noopener">${escapeHtml(config.registration.hotelFormLabel || "Hotel Booking Form")} →</a></div>`
+                 : ""
+             }`
+          : ""
+      }
       <div class="directions-list">
         ${dirsHtml}
       </div>
