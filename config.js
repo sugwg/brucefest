@@ -112,7 +112,7 @@ window.CONFERENCE_CONFIG = {
       "The hotel offers participants a special conference room rate that includes breakfast, dinner, and access to the spa facilities. Lunch tickets are available for purchase. The hotel will host the meeting’s discussions and activities, and we ask everyone to stay there."
     ],
     venueWipText: "",
-    hotelBooking: "To book at the conference rate, fill out the hotel booking form (PDF) and send it directly to the hotel at booking@hotelcontinentalischia.it by 22 March 2027. Rates: €170/night single occupancy, €220/night double occupancy (total for two people), breakfast and dinner included. The conference is conceived as a residential meeting, so we ask all participants to stay at the Hotel Continental Ischia for the duration of the conference.",
+    hotelBooking: "To book at the conference rate, fill out the hotel booking form (PDF) and send it directly to the hotel at booking@hotelcontinentalischia.it by 22 March 2027. The form explains how to pay the hotel; hotel costs are paid directly to the hotel, separately from the conference fee. Rates: €170/night single occupancy, €220/night double occupancy (total for two people), breakfast and dinner included. The conference is conceived as a residential meeting, so we ask all participants to stay at the Hotel Continental Ischia for the duration of the conference.",
     directions: [
       {
         title: "By Air or High-Speed Rail to Naples",

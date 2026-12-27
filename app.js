@@ -225,7 +225,7 @@
       ${venueAndTravel.venueWipText ? `<p class="status-note">${escapeHtml(venueAndTravel.venueWipText)}</p>` : ""}
       ${
         venueAndTravel.hotelBooking
-          ? `<h3 class="sub-label">Hotel Booking</h3>
+          ? `<h3 class="sub-label" id="hotel">Hotel Booking &amp; Payment</h3>
              <div class="editorial-prose"><p>${escapeHtml(venueAndTravel.hotelBooking)}</p></div>
              ${
                config.registration && config.registration.hotelFormUrl
